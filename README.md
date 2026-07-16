@@ -13,3 +13,4 @@ to run the website/frontend:
 (first go into the Signlanguage folder by cd signlanguage)
 npm start
 
+# Sign-Language-Prediction-the-DL-approach
